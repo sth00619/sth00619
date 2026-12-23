@@ -43,11 +43,11 @@
 | [WO-08](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-08-rtb-bidding) | RTB 입찰 전략 & 예산 페이싱 | 4개 전략 재생 · 관측 지원 범위 내 비교 | ML Engineer (광고) | ✅ |
 | [WO-09](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-09-ope-recommender) | 2단 추천 + 반사실 평가 | DR 실측 대비 오차 0.027%p | ML Engineer (추천) | ✅ |
 | [WO-10](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-10-uplift-targeting) | 프로모션 업리프트 타기팅 | Qini 6개 정책 비교, 반응 기준선이 우위(차이 95% 구간에 0 포함) | DS (인과추론) | ✅ |
-| [WO-11](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-11-dispatch-vrptw) | 배달 배차 OR 시뮬레이터 ⭐ | Solomon gap 0.00~9.02% · MIP 배치 거리 7.92%↓ | ML/OR DS | ✅ |
+| [WO-11](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-11-dispatch-vrptw) | 배달 배차 OR 시뮬레이터 ⭐ | Solomon gap 0.00\~9.02% · MIP 배치 거리 7.92%↓ | ML/OR DS | ✅ |
 | [WO-12](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-12-demand-quantile-forecast) | 수요 분위수 예측 | 누수 없는 28일 직접 예측, 품목 커버리지 86.82% vs 집계 58.33% | DS (예측) | ✅ |
 | [WO-13](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-13-fraud-detection) | 실시간 사기탐지 | 시간 분할 PR-AUC 0.5615, 무작위 분할 대비 -22.92%p · 비용 가정 기준 26.07% 절감 | DS · MLE | ✅ |
 | [WO-14](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-14-credit-stability) | 신용평가 모델 안정성 | 다중 테이블 조인 ROC-AUC +1.801%p · 평균 PSI +0.000085(모든 피처 0.25 미만) | 금융 DS | ✅ |
-| [WO-15](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-15-cohort-retention) | 코호트·리텐션 분석 | 고객 식별자 오류 시 재구매율 0%, 올바른 식별자로 3.00~3.12% · 다음 달 가중 리텐션 0.483% | 데이터 분석가 | ✅ |
+| [WO-15](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-15-cohort-retention) | 코호트·리텐션 분석 | 고객 식별자 오류 시 재구매율 0%, 올바른 식별자로 3.00\~3.12% · 다음 달 가중 리텐션 0.483% | 데이터 분석가 | ✅ |
 | [WO-16](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-16-text-to-sql-guardrails) | Text-to-SQL 에이전트와 가드레일 | 200문항 표본 EX 28.57%→32.14%(개선 프롬프트+가드레일), 위험 SQL 차단 1/1·공격 10/10, 오탐 0/3 | AI Agent | ✅ |
 | [WO-17](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-17-hybrid-search-ltr) | 하이브리드 상품 검색과 LTR | 8,956개 쿼리, 이진 NDCG@10 +0.0155·등급 NDCG@10 +0.0109(두 기준 모두 개선, 크기는 다름) | ML Engineer (검색) | ✅ |
 | [WO-18](https://github.com/sth00619/Personal-Portfolio/tree/main/projects/wo-18-llm-gateway) | LLM 게이트웨이 ⭐ | 장애 6/6건 backup 전환(손실 0, 최초 전환 80ms), 타임아웃 시 비용 장부 일치율 33.33%(142/426 micro-USD) | AI 백엔드 | ✅ |
@@ -86,7 +86,7 @@
 
 | 트랙 | 내용 | 진행 |
 |---|---|---|
-| **B · 금융·수학** | 확률통계 (MIT 6.041SC · Stat110 · CS109) · 선형대수 (MIT 18.06→18.065) · DS/ML (ISLP→CS229) | 확률통계 §1~3 샘플 |
+| **B · 금융·수학** | 확률통계 (MIT 6.041SC · Stat110 · CS109) · 선형대수 (MIT 18.06→18.065) · DS/ML (ISLP→CS229) | 확률통계 §1\~3 샘플 |
 | **C · 에이전트·Harness** | ReAct · 워크플로 5패턴 · CoALA 메모리 · MCP · SWE-bench · τ-bench | 목차 작성 |
 | **D · SQL·DB** | CMU 15-445 · PostgreSQL Exercises · DataLemur · 차원 모델링 (Kimball) · dbt | 시작 전 |
 
