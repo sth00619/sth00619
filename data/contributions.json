@@ -1270,7 +1270,7 @@
     },
     {
       "date": "2026-12-25",
-      "level": 0
+      "level": 1
     },
     {
       "date": "2025-12-27",
@@ -1479,11 +1479,15 @@
     {
       "date": "2026-12-19",
       "level": 1
+    },
+    {
+      "date": "2026-12-26",
+      "level": 0
     }
   ],
   "stats": {
-    "total_contribution_days": 179,
-    "current_streak": 13,
+    "total_contribution_days": 180,
+    "current_streak": 0,
     "longest_streak": 13
   }
 }
